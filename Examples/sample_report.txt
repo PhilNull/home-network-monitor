@@ -1,0 +1,64 @@
+========================================
+HOME NETWORK SCAN REPORT
+========================================
+EXAMPLE REPORT - SIMULATED DATA
+
+Scan date: Sat Dec 19 05:00:00 EST 2026
+Target network: 192.0.2.0/24
+========================================
+
+HOST DISCOVERY RESULTS
+
+Nmap scan report for 192.0.2.1
+Host is up.
+
+Nmap scan report for 192.0.2.10
+Host is up.
+
+Nmap scan report for 192.0.2.25
+Host is up.
+
+Nmap scan report for 192.0.2.50
+Host is up.
+
+Nmap done: 256 IP addresses (4 hosts up) scanned.
+
+========================================
+PORT AND SERVICE DISCOVERY
+========================================
+
+Nmap scan report for 192.0.2.1
+Host is up.
+
+PORT     STATE     SERVICE
+53/tcp   open      domain
+80/tcp   open      http
+443/tcp  open      https
+
+Nmap scan report for 192.0.2.10
+Host is up.
+
+PORT     STATE     SERVICE
+22/tcp   open      ssh
+
+Nmap scan report for 192.0.2.25
+Host is up.
+
+PORT     STATE     SERVICE
+135/tcp  open      msrpc
+445/tcp  open      microsoft-ds
+
+Nmap scan report for 192.0.2.50
+Host is up.
+
+PORT     STATE     SERVICE
+80/tcp   open      http
+443/tcp  filtered  https
+
+========================================
+Scan finished: Sat Dec 19 05:00:30 EST 2026
+
+DISCLAIMER:
+This report contains fictional data for
+demonstration purposes. It is not actual
+network scan output.
