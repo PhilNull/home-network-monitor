@@ -1,0 +1,25 @@
+# Private network configuration
+/config.sh
+/config.sh.bak
+
+# Generated network reports
+/Reports/
+
+# Execution logs
+/Logs/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+
+# Editor settings
+.vscode/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Exclude accidental testing directory
+/\#/
